@@ -51,3 +51,7 @@ Color palettes: **Penumbra** by Neal McKee — <https://github.com/nealmckee/pen
 - No per-image handling — screenshots and light ads stay light
 - One global theme, not per-tab
 - Selector-based: if HN changes its markup some elements may fall back to the base text color
+
+### Thanks
+
+@syscl for his self-hosted LLM: qwen4-35b-a3b-gsq-rco-iq3_xxs
