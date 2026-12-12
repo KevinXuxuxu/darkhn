@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "HN Dark Mode",
+  "version": "3.2",
+  "description": "Themeable dark mode for news.ycombinator.com (Penumbra palettes)",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HN theme"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://news.ycombinator.com/*",
+        "http://news.ycombinator.com/*"
+      ],
+      "js": [
+        "apply.js"
+      ],
+      "all_frames": true
+    }
+  ]
+}
